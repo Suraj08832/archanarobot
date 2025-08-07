@@ -1,4 +1,4 @@
-# Voics Chatbot Module Credits Pranav Ajay 🐰Github = Red-Aura 🐹 Telegram= @madepranav
+# Voics Chatbot Module Credits Pranav Ajay 🐰Github = Red-Aura 🐹 Telegram= @crush_hu_tera
 # @lyciachatbot support Now
 import os
 import aiofiles
@@ -30,11 +30,11 @@ async def ai_lycia(url):
 @LYCIA.on_message(filters.command("MilanKiGirlfriend"))
 async def Lycia(_, message):
     if len(message.command) < 2:
-        await message.reply_text("MilanKiGirlfriend AI Voice Chatbot")
+        await message.reply_text("archanaAI Voice Chatbot")
         return
     text = message.text.split(None, 1)[1]
     lycia = text.replace(" ", "%20")
-    m = await message.reply_text("MilanKiGirlfriend Is Best...")
+    m = await message.reply_text("archanaIs Best...")
     try:
         L = await fetch(f"https://api.affiliateplus.xyz/api/chatbot?message={lycia}&botname=Lycia&ownername=Pranav&user=1")
         chatbot = L["message"]
@@ -43,7 +43,7 @@ async def Lycia(_, message):
     except Exception as e:
         await m.edit(str(e))
         return
-    await m.edit("Made By @patelmilan07 ...")
+    await m.edit("Made By @crush_hu_tera ...")
     LyciaVoice = await ai_lycia(VoiceAi)
     await m.edit("Repyping...")
     await message.reply_audio(audio=LyciaVoice, title=chatbot, performer=name)
